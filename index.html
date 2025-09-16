@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyBoot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>MONEYBOOT ROCKET</h1>
+            <p class="subtitle">Sistema de Lançamento Inteligente</p>
+        </div>
+        
+        <div class="launch-area">
+            <div class="stars-background" id="starsBackground"></div>
+            <div class="rocket-container">
+                <div class="rocket" id="rocket">
+                    <div class="rocket-body">
+                        <div class="rocket-tip">
+                            <div class="tip-window"></div>
+                        </div>
+                        <div class="rocket-main">
+                            <div class="rocket-logo">MONEYBOOT</div>
+                            <div class="rocket-windows">
+                                <div class="window"></div>
+                                <div class="window"></div>
+                                <div class="window"></div>
+                            </div>
+                            <div class="rocket-stripes">
+                                <div class="stripe"></div>
+                                <div class="stripe"></div>
+                            </div>
+                        </div>
+                        <div class="rocket-fins">
+                            <div class="fin left">
+                                <div class="fin-detail"></div>
+                            </div>
+                            <div class="fin right">
+                                <div class="fin-detail"></div>
+                            </div>
+                        </div>
+                        <div class="rocket-engines">
+                            <div class="engine main-engine"></div>
+                            <div class="engine side-engine left"></div>
+                            <div class="engine side-engine right"></div>
+                        </div>
+                    </div>
+                    <div class="rocket-fire" id="rocketFire">
+                        <div class="fire-core"></div>
+                        <div class="fire-outer"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="launch-pad">
+                <div class="pad-base">
+                    <div class="pad-lights">
+                        <div class="light"></div>
+                        <div class="light"></div>
+                        <div class="light"></div>
+                        <div class="light"></div>
+                    </div>
+                </div>
+                <div class="pad-tower">
+                    <div class="tower-lights">
+                        <div class="tower-light"></div>
+                        <div class="tower-light"></div>
+                        <div class="tower-light"></div>
+                    </div>
+                </div>
+                <div class="launch-smoke" id="launchSmoke"></div>
+            </div>
+        </div>
+        
+        <div class="control-panel">
+            <div class="status-display">
+                <div class="status-item">
+                    <span class="label">Status:</span>
+                    <span class="value" id="status">Aguardando</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Conexão:</span>
+                    <span class="value" id="connection">Desconectado</span>
+                </div>
+            </div>
+            
+            <button class="start-button" id="startButton">
+                <span class="button-text">INICIAR LANÇAMENTO</span>
+                <div class="button-glow"></div>
+            </button>
+        </div>
+        
+        <div class="particles" id="particles"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
